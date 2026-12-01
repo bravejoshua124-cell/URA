@@ -1,0 +1,6 @@
+{
+  "name": "URA Employment-Income Analysis Assistant",
+  "description": "Uganda Revenue Authority PAYE payroll analysis and VAT Sales & Purchase analysis suite for identifying tax compliance risks and EFRIS reconciliations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
