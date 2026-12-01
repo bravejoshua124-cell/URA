@@ -6,3 +6,20 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Python / FastAPI / Pytest
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local private vault & test artifacts
+.ura-audit-vault/
+ura_audit_vault/
+test-results/
+playwright-report/
+tmp/
